@@ -8,10 +8,8 @@
 
 Al ingresar al icono de guías se podrá tener acceso a una diversidad de tópicos para 
 
-[Inicio](https://postimg.cc/9zJXZc2r)
+[Whats-App-Image-2021-01-07-at-1-46-33-PM-1.jpg](https://postimg.cc/9zJXZc2r)
 
 ## Detalle de las guías 
 
 ## Todas las guías 
-
-![Http book1](WhatsApp%20Image%202021-01-07%20at%201.17.48%20PM.jpeg)
