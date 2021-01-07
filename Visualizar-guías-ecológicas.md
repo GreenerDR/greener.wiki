@@ -1,10 +1,10 @@
 # Visualizar guías ecológicas 
 
-* [Guías por temas](#GuíasPorTemas)
-* [Detalle de las guías](#DetalleDeLasGuías)
-* [Guías por temas](#GuíasPorTemas)
+* [Guías por temas](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas/_edit#gu%C3%ADas-por-temas)
+* [Detalle de las guías](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas/_edit#detalle-de-las-gu%C3%ADas)
+* [Guías por temas](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas/_edit#todas-las-gu%C3%ADas)
 
-## Guías por temas 
+## Guías por temas
 
 Al ingresar al icono de guías se podrá
 
