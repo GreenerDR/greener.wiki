@@ -8,7 +8,7 @@
 
 Al ingresar al icono de guías se podrá tener acceso a una diversidad de tópicos para 
 
-[Whats-App-Image-2021-01-07-at-1-46-33-PM-1.jpg](https://postimg.cc/9zJXZc2r)
+[![Inicio](https://i.postimg.cc/65N7sQ1L/Whats-App-Image-2021-01-07-at-1-46-33-PM-1.jpg)](https://postimg.cc/9zJXZc2r)
 
 ## Detalle de las guías 
 
