@@ -3,9 +3,10 @@
 ## Indice
 
 - [Acceder al Perfil](https://github.com/GreenerDR/greener/wiki/Perfil#1-acceder-a-la-secci%C3%B3n-de-perfil)
-- [Contenido del Perfil]()
+- [Contenido del Perfil](https://github.com/GreenerDR/greener/wiki/Perfil#2-contenido-del-perfil)
 
 ---
+
 ### 1. Acceder a la sección de Perfil
 
 Se accede a traves de la sección de Ajustes mediante el botón de Perfil.
