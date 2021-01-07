@@ -6,11 +6,12 @@
 
 ## Guías por temas
 
-Al ingresar al icono de guías se podrá
+Al ingresar al icono de guías se podrá tener acceso a una diversidad de tópicos para 
+
+[Inicio](https://postimg.cc/9zJXZc2r)
 
 ## Detalle de las guías 
 
 ## Todas las guías 
 
-
-![Http book1](https://cinemusefilms.files.wordpress.com/2016/06/87-me-before-you.jpg)
+![Http book1](WhatsApp%20Image%202021-01-07%20at%201.17.48%20PM.jpeg)
