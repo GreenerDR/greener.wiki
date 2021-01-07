@@ -1,8 +1,8 @@
 # Visualizar guías ecológicas 
 
-* [Sección de guías](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas/_edit#acceder-a-la-secci%C3%B3n-de-gu%C3%ADas)
-* [Contenido de guías](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas/_edit#contenido-de-gu%C3%ADas)
-* [Detalle de las guías](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas/_edit#detalle-de-las-gu%C3%ADas)
+* [Sección de guías](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas#acceder-a-la-secci%C3%B3n-de-gu%C3%ADas)
+* [Contenido de guías](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas#contenido-de-gu%C3%ADas)
+* [Detalle de las guías](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas#detalle-de-las-gu%C3%ADas)
 
 ## Acceder a la sección de guías 
 
