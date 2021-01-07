@@ -4,10 +4,11 @@
 
 - [Acceder a la sección de Ajustes](https://github.com/GreenerDR/greener/wiki/Ajustes#1--acceder-a-la-secci%C3%B3n-de-ajustes)
 - [Contenido de Ajustes](https://github.com/GreenerDR/greener/wiki/Ajustes#2-contenido-de-ajustes)
-- [Perfil](
-- [Soporte](
-- [Cerrar Sesión](
+- [Perfil](https://github.com/GreenerDR/greener/wiki/Ajustes#3-perfil)
+- [Soporte](https://github.com/GreenerDR/greener/wiki/Ajustes#4-soporte)
+- [Cerrar Sesión](https://github.com/GreenerDR/greener/wiki/Ajustes#5-cerrar-sesi%C3%B3n)
 
+---
 ###  1.  Acceder a la sección de Ajustes
 
 Se accede a traves de la barra de navegacion inferior(menú) especificamente el tab 5.
