@@ -2,7 +2,7 @@
 
 1. [Inciar Sesion](https://github.com/GreenerDR/greener/wiki/Inciar-Sesion)
 2. Inicio
-3. [Guias](https://github.com/GreenerDR/greener/wiki/Guias)
+3. [Guias](https://github.com/GreenerDR/greener/wiki/Visualizar-gu%C3%ADas-ecol%C3%B3gicas)
 4. Mapas
 5. Eventos
 6. [Ajustes](https://github.com/GreenerDR/greener/wiki/Ajustes)
