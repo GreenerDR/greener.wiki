@@ -1,6 +1,6 @@
 # Visualizar guías ecológicas 
 
-[Guíasportemas](#Guíasportemas)
+[Guías por temas](#Guíasportemas)
 
 ## Guías por temas 
 
