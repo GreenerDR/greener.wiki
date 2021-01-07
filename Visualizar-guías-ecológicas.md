@@ -6,7 +6,7 @@
 
 ## Acceder a la sección de guías 
 
-En el inicio de la aplicación se presentará un menú inferior en donde se podrá mediante un icono de libro acceder a la sección de guías.
+En el inicio de la aplicación se presentará un menú inferior en donde mediante un icono de libro accederás a la sección de guías.
 
 [![Inicio](https://i.postimg.cc/Kzv63tzr/Whats-App-Image-2021-01-07-at-1-46-33-PM-1.jpg)](https://postimg.cc/Jyv69DjG)
 
@@ -14,7 +14,7 @@ En el inicio de la aplicación se presentará un menú inferior en donde se podr
 
 ### Guías por temas 
 
-1. Una vez ingresado al icono de guías se podrá tener acceso a una diversidad de tópicos, donde tendremos divididas las guías para escoger el tema ecológico a su preferencia (Sembrar, Compostar, Reciclar, Clasificar).
+1. Una vez ingresado al icono de guías se tendrá acceso a una diversidad de tópicos con una clasificación, y de ese modo escoger el tema ecológico a su preferencia (Sembrar, Compostar, Reciclar, Clasificar).
 
 [![Guías](https://i.postimg.cc/JnGTWx0g/Whats-App-Image-2021-01-07-at-1-46-33-PM-2.jpg)](https://postimg.cc/r02G1SSC)
 
@@ -28,7 +28,7 @@ En el inicio de la aplicación se presentará un menú inferior en donde se podr
 
 ### Total de guías
 
-1. Listado de todas las guías. También tendrás la opción de ver el listado de todas las guías, y de esta forma no te perderás el aprendizaje de ningún tema de nuestras guías disponibles. 
+1. También tendrás la opción de ver el listado de todas las guías, y así no te perderás el aprendizaje de ningún tema de nuestras guías disponibles. 
 
 [![Todas las guías](https://i.postimg.cc/h4mkz44Y/Whats-App-Image-2021-01-07-at-1-46-33-PM-6.jpg)](https://postimg.cc/rz8n7krG)
 
@@ -40,6 +40,6 @@ En el inicio de la aplicación se presentará un menú inferior en donde se podr
 
 [![Detalle de las guías](https://i.postimg.cc/yYQt2DLk/Whats-App-Image-2021-01-07-at-1-46-33-PM-4.jpg)](https://postimg.cc/mt9mHgfs)
 
-2. Si quieres abundar más del tema, te daremos la oportunidad de visitar directamente el sitio web donde se encuentra la información completa, y con una mayor profundidad aprenderás a como llevar una vida más verde. 
+2. Si quieres abundar más del tema, te daremos la oportunidad de visitar directamente el sitio web donde se encuentra la información de la guía ecológica, y con una mayor profundidad aprenderás a como llevar una vida más verde. 
 
 [![Sitio web de la guía](https://i.postimg.cc/4y82C0br/Whats-App-Image-2021-01-07-at-1-46-33-PM-5.jpg)](https://postimg.cc/zHgFK0Qj)
