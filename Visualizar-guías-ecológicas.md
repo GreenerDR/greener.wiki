@@ -1,8 +1,9 @@
 # Visualizar guías ecológicas 
 
-Ver guías por temas 
+[Guíasportemas](#Guíasportemas)
 
-[Ver todas las guías](#Ver todas las guías)
-Detalle de las guías 
+## Guías por temas 
 
-## Ver guías por temas 
+## Detalle de las guías 
+
+## Todas las guías 
