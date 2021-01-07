@@ -1,3 +1,0 @@
-# Visualizar guías ecológicas 
-
-* lkl
