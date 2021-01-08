@@ -7,6 +7,6 @@
 3. [Guias](https://github.com/GreenerDR/greener/wiki/3.-Guias)
 4. Mapas
 5. Eventos
-6. [Ajustes](https://github.com/GreenerDR/greener/wiki/Ajustes)
+6. [Ajustes](https://github.com/GreenerDR/greener/wiki/6.-Ajustes)
 7. [Soporte](https://github.com/GreenerDR/greener/wiki/Soporte)
 8. [Perfil](https://github.com/GreenerDR/greener/wiki/Perfil)
