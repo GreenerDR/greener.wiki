@@ -9,4 +9,4 @@
 5. Eventos
 6. [Ajustes](https://github.com/GreenerDR/greener/wiki/6.-Ajustes)
 7. [Soporte](https://github.com/GreenerDR/greener/wiki/7.-Soporte)
-8. [Perfil](https://github.com/GreenerDR/greener/wiki/Perfil)
+8. [Perfil](https://github.com/GreenerDR/greener/wiki/8.-Perfil)
