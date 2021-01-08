@@ -16,18 +16,36 @@ Se accede a traves de la barra de navegacion inferior(menú) especificamente el 
 
 ### 2.1.  Entrada de busqueda de locaciones
 
+
+![Entrada](https://i.postimg.cc/MTg29czF/Input-field.jpg "Entrada para busqueda")
+
+
 ### 2.2.  Filtros de locaciones
 
-![image.png](https://i.postimg.cc/1z5QXhWJ/Filtro-0.jpg)
+![Sin filtro](https://i.postimg.cc/1z5QXhWJ/Filtro-0.jpg "Sin filtro")
+![Filtro centros de acopio](https://i.postimg.cc/90T3KWMF/Filtro-1.jpg "Filtro centros de acopio")
+![Filtro tiendas](https://i.postimg.cc/mDPW33W9/Filtro-2.jpg "Filtro tiendas")
+![Filtro contenedores](https://i.postimg.cc/BvYG1Yks/Filtro-3.jpg "Filtro contenedores")
 
 ### 2.3.  Marcadores del mapa
 
+![Marcador](https://i.postimg.cc/3Jm7bZ4C/Marker.jpg "Marcadores")
+
 ### 2.4.  Botón "Ver locaciones"
-![image.png](https://i.postimg.cc/qvGrpMGN/Ver-locaciones-bar.jpg)
+![Lista locaciones](https://i.postimg.cc/28QRx8M0/Ver-locaciones.jpg "Lista locaciones")
 
 ### 3.  Ventana de locación específica
 
 Esta ventana muestra información importante de la locación seleccionada. Se puede acceder al presionar los marcadores en el mapa o al presionar una de las locaciones en la lista que se presentan al tocar el botón "Ver locaciones".
 
-![image.png](https://i.postimg.cc/66GNyh0J/Location-Screen.jpg)
+Una vez en este apartado, tendrá acceso a:
+
+* Fotos del recinto.
+* Descripcción del lugar.
+* Locación que te permitirá conectar con cualquier app de navegación.
+* Número de teléfono que conectará con la aplicación de llamadas por defecto.
+* Página web que conectará con el navegador para visitar la página.
+
+
+![Locacion](https://i.postimg.cc/907sXS0f/Changed-location.jpg "Locacion")
 
