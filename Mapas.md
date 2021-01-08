@@ -1,9 +1,9 @@
 # Vista de mapas
 
 ## Indice
-* [Acceder a la sección de Mapas]()
-* [Contenido de la vista de Mapas]()
-* [Ventana de locación específica]()
+* [Acceder a la sección de Mapas](https://github.com/GreenerDR/greener/wiki/Mapas#1--acceder-a-la-secci%C3%B3n-de-mapas)
+* [Contenido de la vista de Mapas](https://github.com/GreenerDR/greener/wiki/Mapas#2--contenido-de-la-vista-de-mapas)
+* [Ventana de locación específica](https://github.com/GreenerDR/greener/wiki/Mapas#3--ventana-de-locaci%C3%B3n-espec%C3%ADfica)
 ---
 
 ### 1.  Acceder a la sección de Mapas
