@@ -3,6 +3,10 @@
 ## Indice
 * [Acceder a la sección de Mapas](https://github.com/GreenerDR/greener/wiki/Mapas#1--acceder-a-la-secci%C3%B3n-de-mapas)
 * [Contenido de la vista de Mapas](https://github.com/GreenerDR/greener/wiki/Mapas#2--contenido-de-la-vista-de-mapas)
+  *  [Entrada de busqueda de locaciones]()
+  *  [Filtros de locaciones]()
+  *  [Marcadores del mapa]()
+  *  [Botón "Ver locaciones"]()
 * [Ventana de locación específica](https://github.com/GreenerDR/greener/wiki/Mapas#3--ventana-de-locaci%C3%B3n-espec%C3%ADfica)
 ---
 
@@ -14,24 +18,24 @@ Se accede a traves de la barra de navegacion inferior(menú) especificamente el 
 
 ### 2.  Contenido de la vista de Mapas
 
-### 2.1.  Entrada de busqueda de locaciones
+ * ### 2.1.  Entrada de busqueda de locaciones
 
 
 ![Entrada](https://i.postimg.cc/MTg29czF/Input-field.jpg "Entrada para busqueda")
 
 
-### 2.2.  Filtros de locaciones
+ * ### 2.2.  Filtros de locaciones
 
 ![Sin filtro](https://i.postimg.cc/1z5QXhWJ/Filtro-0.jpg "Sin filtro")
 ![Filtro centros de acopio](https://i.postimg.cc/90T3KWMF/Filtro-1.jpg "Filtro centros de acopio")
 ![Filtro tiendas](https://i.postimg.cc/mDPW33W9/Filtro-2.jpg "Filtro tiendas")
 ![Filtro contenedores](https://i.postimg.cc/BvYG1Yks/Filtro-3.jpg "Filtro contenedores")
 
-### 2.3.  Marcadores del mapa
+ * ### 2.3.  Marcadores del mapa
 
 ![Marcador](https://i.postimg.cc/3Jm7bZ4C/Marker.jpg "Marcadores")
 
-### 2.4.  Botón "Ver locaciones"
+ * ### 2.4.  Botón "Ver locaciones"
 ![Lista locaciones](https://i.postimg.cc/28QRx8M0/Ver-locaciones.jpg "Lista locaciones")
 
 ### 3.  Ventana de locación específica
