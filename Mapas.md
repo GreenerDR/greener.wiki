@@ -22,11 +22,15 @@ La ventana contiene la locación de distintos lugares en el territorio dominican
 
  * ### 2.1.  Entrada de busqueda de locaciones
 
+En esta entrada de información, el usuario puede introducir el nombre de una localización, si esta se encuentra en el sistema, fijará la pantalla sobre esta.
+
 
 ![Entrada](https://i.postimg.cc/MTg29czF/Input-field.jpg "Entrada para busqueda")
 
 
  * ### 2.2.  Filtros de locaciones
+
+Estos botones permiten filtrar las localidades que son visibles en la ventana de mapas, según el tipo seleccionado, solo se podrán ver lugares cuyas funciones y actividades correspondan con el deseado. 
 
 ![Sin filtro](https://i.postimg.cc/1z5QXhWJ/Filtro-0.jpg "Sin filtro")
 ![Filtro centros de acopio](https://i.postimg.cc/90T3KWMF/Filtro-1.jpg "Filtro centros de acopio")
@@ -40,6 +44,9 @@ Estos son botones que marcan la locación de los lugares ecológicos, visualment
 ![Marcador](https://i.postimg.cc/3Jm7bZ4C/Marker.jpg "Marcadores")
 
  * ### 2.4.  Botón "Ver locaciones"
+
+Este botón abre en la parte inferior de la pantall, una lista de las locaciónes disponibles en el sistema Greener.
+
 ![Lista locaciones](https://i.postimg.cc/28QRx8M0/Ver-locaciones.jpg "Lista locaciones")
 
 ### 3.  Ventana de locación específica
