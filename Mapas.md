@@ -1,9 +1,9 @@
 # Vista de mapas
 
 ## Indice
-- Acceder a la sección de Mapas
-- Contenido de la vista de Mapas
-- Ventana de locación específica
+* [Acceder a la sección de Mapas]()
+* [Contenido de la vista de Mapas]()
+* [Ventana de locación específica]()
 ---
 
 ### 1.  Acceder a la sección de Mapas
