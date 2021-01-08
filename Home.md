@@ -2,9 +2,9 @@
 
 ### Tabla de contenido
 
-1. [Inciar Sesion](https://github.com/GreenerDR/greener/wiki/1.-Inciar-Sesion)
+1. [Inciar Sesión](https://github.com/GreenerDR/greener/wiki/1.-Inciar-Sesion)
 2. Inicio
-3. [Guias](https://github.com/GreenerDR/greener/wiki/3.-Guias)
+3. [Guías](https://github.com/GreenerDR/greener/wiki/3.-Guias)
 4. Mapas
 5. Eventos
 6. [Ajustes](https://github.com/GreenerDR/greener/wiki/6.-Ajustes)
