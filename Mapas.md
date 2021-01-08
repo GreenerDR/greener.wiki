@@ -14,16 +14,20 @@ Se accede a traves de la barra de navegacion inferior(menú) especificamente el 
 
 ### 2.  Contenido de la vista de Mapas
 
-### 3.  Entrada de busqueda de locaciones
+### 2.1.  Entrada de busqueda de locaciones
 
-### 4.  Filtros de locaciones
+### 2.2.  Filtros de locaciones
 
-### 5.  Marcadores del mapa
+![image.png](https://i.postimg.cc/1z5QXhWJ/Filtro-0.jpg)
 
-### 6.  Botón "Ver locaciones"
+### 2.3.  Marcadores del mapa
+
+### 2.4.  Botón "Ver locaciones"
+![image.png](https://i.postimg.cc/qvGrpMGN/Ver-locaciones-bar.jpg)
 
 ### 3.  Ventana de locación específica
 
 Esta ventana muestra información importante de la locación seleccionada. Se puede acceder al presionar los marcadores en el mapa o al presionar una de las locaciones en la lista que se presentan al tocar el botón "Ver locaciones".
 
-![image.png](https://i.postimg.cc/qvGrpMGN/Ver-locaciones-bar.jpg)
+![image.png](https://i.postimg.cc/66GNyh0J/Location-Screen.jpg)
+
