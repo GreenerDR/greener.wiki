@@ -3,10 +3,10 @@
 ## Indice
 * [Acceder a la sección de Mapas](https://github.com/GreenerDR/greener/wiki/Mapas#1--acceder-a-la-secci%C3%B3n-de-mapas)
 * [Contenido de la vista de Mapas](https://github.com/GreenerDR/greener/wiki/Mapas#2--contenido-de-la-vista-de-mapas)
-  *  [Entrada de busqueda de locaciones]()
-  *  [Filtros de locaciones]()
-  *  [Marcadores del mapa]()
-  *  [Botón "Ver locaciones"]()
+  *  [Entrada de busqueda de locaciones](https://github.com/GreenerDR/greener/wiki/Mapas#21--entrada-de-busqueda-de-locaciones)
+  *  [Filtros de locaciones](https://github.com/GreenerDR/greener/wiki/Mapas#22--filtros-de-locaciones)
+  *  [Marcadores del mapa](https://github.com/GreenerDR/greener/wiki/Mapas#23--marcadores-del-mapa)
+  *  [Botón "Ver locaciones"](https://github.com/GreenerDR/greener/wiki/Mapas#24--bot%C3%B3n-ver-locaciones)
 * [Ventana de locación específica](https://github.com/GreenerDR/greener/wiki/Mapas#3--ventana-de-locaci%C3%B3n-espec%C3%ADfica)
 ---
 
