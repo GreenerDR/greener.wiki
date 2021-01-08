@@ -35,6 +35,8 @@ La ventana contiene la locación de distintos lugares en el territorio dominican
 
  * ### 2.3.  Marcadores del mapa
 
+Estos son botones que marcan la locación de los lugares ecológicos, visualmente indican que tipo de centro ecológico es y al ser presionados, nos lleva a [una pestaña](https://github.com/GreenerDR/greener/wiki/Mapas#3--ventana-de-locaci%C3%B3n-espec%C3%ADfica) con información especifica del lugar del marcador seleccionado.
+
 ![Marcador](https://i.postimg.cc/3Jm7bZ4C/Marker.jpg "Marcadores")
 
  * ### 2.4.  Botón "Ver locaciones"
