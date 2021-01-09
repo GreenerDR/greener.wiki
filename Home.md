@@ -3,7 +3,7 @@
 ### Tabla de contenido
 
 1. [Iniciar Sesión](https://github.com/GreenerDR/greener/wiki/1.-Inciar-Sesion)
-2. [Inicio](https://github.com/GreenerDR/greener/wiki/2.-Incio)
+2. [Inicio](https://github.com/GreenerDR/greener/wiki/2.-Inicio)
 3. [Guías](https://github.com/GreenerDR/greener/wiki/3.-Guias)
 4. [Mapas](https://github.com/GreenerDR/greener/wiki/4.-Mapas)
 5. [Eventos](https://github.com/GreenerDR/greener/wiki/5.-Eventos)
